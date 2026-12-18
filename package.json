@@ -1,0 +1,17 @@
+{
+  "name": "classroom-prd-ux",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Indeks Tugas — prototipe Google Classroom berbasis PRD + UX-Skill (konsep tidak resmi).",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "test": "node --test tests/core.test.js",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
